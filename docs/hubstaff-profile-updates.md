@@ -350,3 +350,17 @@ correct, the other two need changing.
 - **Profile visibility** is set to "Everyone" — correct.
 - **Experience: 3 years** — accurate.
 - **The attached CV does not name the NDA client.** Verified, not assumed.
+
+## 2026-11-23 — About + CV
+
+- About, 2nd paragraph: "Right now I build the platform…" replaced with: "Most recently
+  (Feb–Nov 2026) I was one of the core engineers on the platform behind California's legally
+  required natural hazard disclosure reports … I was front-end lead on the hazard analysis
+  application and built the customer portal end to end. From Jan to Oct 2026 I was also Lead
+  Full-Stack Developer, under NDA, on a self-hosted legal-document automation platform: I led
+  development of the client's main document product, from questionnaire to signed PDF, and
+  built its systems for copy protection and for turning public court records into ranked sales
+  leads." Rest of the About unchanged.
+- CV/Resume replaced with `docs/cv/Miko-Canares-CV-Hubstaff.pdf` (122 KB). After save Hubstaff
+  showed it as "still converting".
+- Verified on the public profile: new paragraph present, "Right now" gone, no NDA names.

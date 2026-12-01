@@ -47,7 +47,7 @@ export default function BusinessAutomationServicePage() {
         {
           label: "Explore the 42-workflow automation platform",
           href: "/automation",
-          blurb: "A self-hosted n8n platform for a LegalTech firm — document generation, court-data ingestion, e-signature, and scheduling on one backbone.",
+          blurb: "A self-hosted n8n platform for Cardinal Consolidated Ventures — document generation, court-data ingestion, e-signature, and scheduling on one backbone.",
         },
         {
           label: "Explore the ACE clinical placement platform",

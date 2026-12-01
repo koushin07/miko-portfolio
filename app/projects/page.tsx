@@ -61,12 +61,12 @@ export default function ProjectsPage() {
       <section id="private-legaltech" className="noise-bg relative scroll-mt-16 overflow-hidden border-t border-border/60">
         <div className="relative mx-auto max-w-[1240px] px-6 py-24 lg:px-8 lg:py-32">
           <div className="max-w-2xl space-y-4">
-            <p className="text-node text-amber">PRIVATE / NDA</p>
-            <h2 className="text-h2 text-foreground">LegalTech Platform — six internal systems.</h2>
+            <p className="text-node text-amber">CLIENT SYSTEM · CARDINAL CONSOLIDATED VENTURES</p>
+            <h2 className="text-h2 text-foreground">Cardinal Consolidated Ventures — six internal systems.</h2>
             <p className="text-sm text-muted-foreground">Full-Stack Developer · 6 Internal Systems · Active Production</p>
             <p className="text-base leading-relaxed text-muted-foreground">
-              Architecture and engineering patterns shown with sensitive details removed — no company name, links, or
-              screenshots.
+              Legal-document platform. These are internal tools, so there are no public links or screenshots; the architecture
+              and engineering patterns are described below.
             </p>
           </div>
 

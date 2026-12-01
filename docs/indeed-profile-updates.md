@@ -128,3 +128,9 @@ self-hosted legal-document automation platform…" plus a bullet "Led developmen
 client's main document product…" (product name withheld under NDA). Summaries that said
 "was sole engineer" now say "was lead (full-stack) developer". Verified live, no "sole
 engineer" left on the page.
+
+## 2026-11-23 — CV file (NOT done)
+
+Tried "Replace file" on `miko-canares.pdf` (Aug 22) twice; the upload never registered and the
+old file is unchanged. Replace it by hand with `public/Miko-Canares-CV.pdf`
+(profile.indeed.com → miko-canares.pdf → ⋯ → Replace file).

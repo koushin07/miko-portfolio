@@ -14,7 +14,7 @@ export interface ExplorerProject {
   categoryLabel: string
   filter: ExplorerCategory
   type: string
-  status?: "PRODUCTION" | "PRIVATE / NDA"
+  status?: "PRODUCTION" | "CLIENT SYSTEM"
   featured?: boolean
   oneLiner: string
   problem: string
@@ -75,17 +75,17 @@ export const explorerProjects: ExplorerProject[] = [
   },
   {
     id: "legaltech",
-    name: "AUTOMATION / LEGALTECH",
+    name: "AUTOMATION / CARDINAL CONSOLIDATED",
     categoryLabel: "AUTOMATION PLATFORM",
     filter: "AUTOMATION",
     type: "N8N / ORCHESTRATION",
-    status: "PRIVATE / NDA",
+    status: "CLIENT SYSTEM",
     featured: true,
     oneLiner: "42 production workflows on one n8n backbone.",
     problem:
       "A legal-document business runs on court data, intake, documents, e-signatures, and scheduling — each in a different tool. Every manual handoff was a delay or an error.",
     stack: "n8n · Supabase · Gemini · Docker",
-    outcome: "Six internal systems and the automation layer connecting them — shown with sensitive details removed.",
+    outcome: "Six internal systems and the automation layer connecting them — internal tools, architecture shown.",
     visual: "automation",
     href: { label: "Explore the automation platform →", url: "/automation" },
   },

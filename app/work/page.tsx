@@ -23,9 +23,9 @@ export const metadata = buildMetadata({
 
 const capabilities = [
   { label: "FULL-STACK", line: "Frontend to database, one owner.", proof: "ReadMindMe · Atlas Portal · ACE" },
-  { label: "AI / RAG", line: "Retrieval, structured outputs, moderation.", proof: "ReadMindMe · LegalTech" },
+  { label: "AI / RAG", line: "Retrieval, structured outputs, moderation.", proof: "ReadMindMe · Cardinal Consolidated" },
   { label: "GEOSPATIAL", line: "PostGIS, GeoServer, spatial pipelines.", proof: "Atlas SDI · Atlas NHD" },
-  { label: "AUTOMATION", line: "n8n orchestration, idempotent workflows.", proof: "LegalTech · Roadworthy" },
+  { label: "AUTOMATION", line: "n8n orchestration, idempotent workflows.", proof: "Cardinal Consolidated · Roadworthy" },
   { label: "QA / RELIABILITY", line: "Validation, failure paths, monitoring.", proof: "Every build" },
 ]
 
@@ -71,12 +71,12 @@ export default function WorkPage() {
           index="01"
           category="AUTOMATION PLATFORM"
           tag="N8N / ORCHESTRATION"
-          status="PRIVATE / NDA"
-          name="AUTOMATION / LEGALTECH"
+          status="CLIENT SYSTEM"
+          name="AUTOMATION / CARDINAL CONSOLIDATED"
           valueProp="The system that finds the customers — and the system that delivers to them."
           problem="A legal-document business runs on court data, client intake, documents, e-signatures, and scheduling — each in a different tool. Every manual handoff between them was a delay or an error."
           tech="N8N · SUPABASE · GEMINI · DOCKER"
-          outcome="Six internal systems and the automation layer connecting them — architecture shown with sensitive details removed. Hover the subsystems, then open the Document Factory."
+          outcome="Six internal systems and the automation layer connecting them — internal tools, architecture shown. Hover the subsystems, then open the Document Factory."
           href="/automation"
           hrefLabel="Explore the automation platform →"
           layout="full"

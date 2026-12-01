@@ -193,7 +193,7 @@ export function ProjectsExplorer() {
               <span
                 className={cn(
                   "text-node rounded border px-1.5 py-0.5 text-[0.62rem]",
-                  active.status === "PRIVATE / NDA" ? "border-amber/50 text-amber" : "border-border text-muted-foreground",
+                  active.status === "CLIENT SYSTEM" ? "border-amber/50 text-amber" : "border-border text-muted-foreground",
                 )}
               >
                 {active.status}

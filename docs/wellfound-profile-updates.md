@@ -132,3 +132,7 @@ All three drifts from the 2026-08-22 re-verification note fixed and confirmed li
 | **Desired salary** | $45,000 |
 
 **Re-verified 2026-09-03:** all three fixed fields still holding (bio, LinkedIn URL, $45,000). "Profile last updated Aug 22" — no silent changes since the fix.
+
+## 2026-11-23 — not updated
+
+Still logged out (redirects to /login). Needs Miko to sign in first.

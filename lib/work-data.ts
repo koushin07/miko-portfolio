@@ -97,7 +97,7 @@ export type ProjectCategory = "FULL-STACK" | "GEOSPATIAL" | "E-COMMERCE" | "OPER
 export interface SecondaryProject {
   id: string
   category: ProjectCategory
-  status?: "PRIVATE / NDA" | "CASE STUDY"
+  status?: "CLIENT SYSTEM" | "CASE STUDY"
   title: string
   line: string
   stack: string
@@ -235,8 +235,8 @@ export const secondaryProjects: SecondaryProject[] = [
   {
     id: "legaltech-nda",
     category: "AUTOMATION",
-    status: "PRIVATE / NDA",
-    title: "Private SaaS Platform — LegalTech",
+    status: "CLIENT SYSTEM",
+    title: "Cardinal Consolidated Ventures — Legal-Document Platform",
     line: "Six internal production systems for a legal-document platform — document generation, fingerprinting, lead classification, scheduling, and a Wear OS rule engine.",
     stack: "React · Node.js/Express · Supabase · n8n",
     miniFlow: ["INTAKE", "N8N", "DOCUMENT", "DELIVERY"],

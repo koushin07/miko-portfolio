@@ -14,7 +14,7 @@ export function AutomationStage() {
             I don't just build n8n workflows. I build automation systems.
           </h2>
           <p className="max-w-2xl text-base leading-relaxed text-muted-foreground">
-            For a LegalTech firm (NDA), I built both the system that finds the customers and the system that sells and
+            For Cardinal Consolidated Ventures, a legal-document business, I built both the system that finds the customers and the system that sells and
             delivers to them — 42 production workflows on one self-hosted n8n backbone. Hover the subsystems, then open
             the Document Factory.
           </p>

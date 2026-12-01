@@ -39,7 +39,7 @@ const entries: TimelineEntry[] = [
   },
   {
     role: "Lead Full-Stack Developer",
-    company: "Private SaaS Platform (Client under NDA)",
+    company: "Cardinal Consolidated Ventures",
     period: "Jan 2026 – Oct 2026",
     kind: "Contract",
     featured: true,

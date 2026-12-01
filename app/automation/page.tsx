@@ -44,12 +44,12 @@ export default function AutomationPage() {
             I built both the system that finds the customers and the system that sells and delivers to them.
           </h1>
           <p className="text-lg-custom mt-6 max-w-2xl text-muted-foreground">
-            A production customer-acquisition and business-automation system, built for a LegalTech firm (NDA). Daily
+            A production customer-acquisition and business-automation system, built for Cardinal Consolidated Ventures, a legal-document business. Daily
             public court data becomes qualified leads. A customer&apos;s purchase becomes a finished, fingerprinted
             document. 42 production workflows run it all on one self-hosted n8n backbone.
           </p>
           <p className="text-node mt-8 text-muted-foreground/80">
-            ARCHITECTURE SHOWN WITH SENSITIVE DETAILS REMOVED
+            INTERNAL TOOLS — ARCHITECTURE SHOWN, NO PUBLIC LINKS
           </p>
         </div>
       </section>

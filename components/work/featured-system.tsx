@@ -18,7 +18,7 @@ interface FeaturedSystemProps {
   index: string
   category: string
   tag?: string
-  status?: "PRODUCTION" | "PRIVATE / NDA" | "CASE STUDY"
+  status?: "PRODUCTION" | "CLIENT SYSTEM" | "CASE STUDY"
   name: string
   valueProp: string
   problem: string
@@ -57,7 +57,7 @@ export function FeaturedSystem(props: FeaturedSystemProps) {
           <span
             className={cn(
               "text-node rounded border px-1.5 py-0.5 text-[0.62rem]",
-              status === "PRIVATE / NDA" ? "border-amber/50 text-amber" : "border-border text-muted-foreground",
+              status === "CLIENT SYSTEM" ? "border-amber/50 text-amber" : "border-border text-muted-foreground",
             )}
           >
             {status}

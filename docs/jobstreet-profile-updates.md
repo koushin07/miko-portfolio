@@ -133,3 +133,9 @@ self-hosted legal-document automation platform…" plus a bullet "Led developmen
 client's main document product…" (product name withheld under NDA). Summaries that said
 "was sole engineer" now say "was lead (full-stack) developer". Verified live, no "sole
 engineer" left on the page.
+
+## 2026-11-23 — CV file
+
+Uploaded `public/Miko-Canares-CV.pdf` (124 KB, Atlas Feb–Nov 2026 + NDA lead role Jan–Oct 2026).
+JobStreet made it the Default resumé. The previous `Miko-Canares-CV.pdf` (added ~Jul 2026) is
+still saved as a second, non-default resumé — delete it from "Add or manage resumés" if wanted.

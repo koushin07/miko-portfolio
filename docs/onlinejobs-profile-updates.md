@@ -5,6 +5,18 @@ ID Proof score **60** · With Timeproof ✓ · Member since March 2020
 
 ---
 
+## ✅ Applied and verified live — 2026-11-29
+
+**Experience section filled (new OnlineJobs feature)** with 10 roles copied from the CV, newest first: Atlas Geotech (Contract, Feb–Nov 2026), Private SaaS Platform (Client under NDA, Jan–Oct 2026), ACE, ASAP Roadworthys, Boostlab, DXC Technology (Aug 2023–Dec 2025), The Tech Academy, Emport, Freelance (2022–2023, months entered as Jan 2022–Dec 2023), Apollo Tech intern.
+
+**Certification added:** SAP Certified Associate – Process Data Analyst – SAP Signavio (issued Sep 2025, expires Sep 2026; the expiry is shown on the profile).
+
+**About fixed:** the site turns any URL into raw `<a href>` text, so the links are now written as plain text: "Portfolio: ikoy.vercel.app | GitHub: koushin07". Added the line "Available now for full-time or part-time work, on Philippine or US hours."
+
+**Still needs you:** the contact phone that gets attached to applications starts "+99289635…", which doesn't match the CV number (+63 909 611 6995). It isn't in Account Settings, Edit profile or Overview.
+
+---
+
 ## ✅ Applied and verified live — 2026-08-03
 
 All of the following were changed in-browser and confirmed after a full page reload.
